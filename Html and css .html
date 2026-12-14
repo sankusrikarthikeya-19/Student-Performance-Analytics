@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Analytics</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            text-align: center;
+        }
+
+        .container {
+            width: 400px;
+            margin: 40px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            color: #154360;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #2874a6;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #154360;
+        }
+
+        #result {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #d6eaf8;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Performance Analytics</h2>
+
+    <input type="text" placeholder="Student Name">
+
+    <input type="number" placeholder="Roll Number">
+
+    <h3>Enter Subject Marks</h3>
+
+    <input type="number" placeholder="Subject 1 Marks (0-100)">
+
+    <input type="number" placeholder="Subject 2 Marks (0-100)">
+
+    <input type="number" placeholder="Subject 3 Marks (0-100)">
+
+    <h3>Attendance Details</h3>
+
+    <input type="number" placeholder="Total Classes">
+
+    <input type="number" placeholder="Attended Classes">
+
+    <br><br>
+
+    <button type="button">Analyze Performance</button>
+
+    <div id="result">
+        <h3>Performance Report</h3>
+        <p>Results will be displayed here.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
